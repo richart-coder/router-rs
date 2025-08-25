@@ -1,0 +1,8 @@
+[package]
+name = "rust-demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+router_macros = { path = "../router_macros" }
+ctor = "0.2.9"
